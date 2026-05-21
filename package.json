@@ -1,0 +1,27 @@
+{
+  "name": "pi-project-flow",
+  "version": "0.1.0",
+  "description": "Plan/execute workflow and per-project markdown memory for Pi coding agent.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "plan-mode",
+    "agent-memory"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/project-flow.ts"
+    ],
+    "skills": [
+      "./skills"
+    ]
+  }
+}
